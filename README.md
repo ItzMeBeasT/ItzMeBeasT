@@ -1,7 +1,7 @@
 
 <!-- ================= GITHUB ACTIVITY ================= -->
 
-## GitHub Activity
+## `04` — GitHub Activity
 
 <div align="center">
 
@@ -25,7 +25,7 @@
 
 ---
 
-## Contribution Trail
+## `05` — Contribution Trail
 
 <div align="center">
 
