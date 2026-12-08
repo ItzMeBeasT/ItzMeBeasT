@@ -199,79 +199,6 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 
 ---
 
-
-
-
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ItzMeBeasT&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=D99B63&icon_color=B87333&text_color=F5F5F5&include_all_commits=true" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ItzMeBeasT&hide_border=true&background=0D0D0D&ring=B87333&fire=D99B63&currStreakLabel=D99B63&sideLabels=F5F5F5&dates=8A8A8A" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItzMeBeasT&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=D99B63&text_color=F5F5F5&langs_count=8" alt="Top languages"/>
-
-</div>
-
----
-
-## 🌐 Find Me
-
-<div align="center">
-
-<a href="https://github.com/ItzMeBeasT">
-<img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&logo=github&logoColor=F5F5F5" alt="GitHub"/>
-</a>
-
- 
-
-<a href="https://www.linkedin.com/in/regan-jesuraju/">
-<img src="https://img.shields.io/badge/LinkedIn-Regan%20Jesuraju-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
-</a>
-
- 
-
-<a href="http://regan-jesuraju-portfolio-2026.s3-website-ap-southeast-2.amazonaws.com/">
-<img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
-</a>
-
- 
-
-<a href="https://medium.com/@regannbis">
-<img src="https://img.shields.io/badge/Medium-Regan-0D0D0D?style=for-the-badge&logo=medium&logoColor=D99B63" alt="Medium"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## 🔥 Still here?
-
-**Then you've probably found something worth exploring.**
-
-<br/>
-
-<a href="https://github.com/ItzMeBeasT?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20THE%20CODE-B87333?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-</a>
-
-<br/><br/>
-
-<sub>
-Build systems. Solve problems. Keep learning. Keep shipping.
-</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B87333,100:0D0D0D&height=120&section=footer" width="100%" alt=""/>
-
-</div>
 <!-- ================= GITHUB ACTIVITY ================= -->
 
 ## GitHub Activity
@@ -329,5 +256,62 @@ Build systems. Solve problems. Keep learning. Keep shipping.
   src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:B87333,45:3A251A,75:171717,100:0D0D0D"
   alt="Obsidian copper footer"
 />
+
+
+---
+
+## 🌐 Find Me
+
+<div align="center">
+
+<a href="https://github.com/ItzMeBeasT">
+<img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&logo=github&logoColor=F5F5F5" alt="GitHub"/>
+</a>
+
+ 
+
+<a href="https://www.linkedin.com/in/regan-jesuraju/">
+<img src="https://img.shields.io/badge/LinkedIn-Regan%20Jesuraju-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
+</a>
+
+ 
+
+<a href="http://regan-jesuraju-portfolio-2026.s3-website-ap-southeast-2.amazonaws.com/">
+<img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
+</a>
+
+ 
+
+<a href="https://medium.com/@regannbis">
+<img src="https://img.shields.io/badge/Medium-Regan-0D0D0D?style=for-the-badge&logo=medium&logoColor=D99B63" alt="Medium"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🔥 Still here?
+
+**Then you've probably found something worth exploring.**
+
+<br/>
+
+<a href="https://github.com/ItzMeBeasT?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20THE%20CODE-B87333?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+
+<br/><br/>
+
+<sub>
+Build systems. Solve problems. Keep learning. Keep shipping.
+</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B87333,100:0D0D0D&height=120&section=footer" width="100%" alt=""/>
+
+</div>
 
 </div>
