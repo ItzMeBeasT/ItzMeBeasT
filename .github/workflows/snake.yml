@@ -18,14 +18,93 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Generate the contribution snake
       - name: Generate snake animation
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ItzMeBeasT
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23E7B783&color_dots=%230F1110,%23231A15,%235C3825,%23B87333,%23D99B63
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E7B783&color_dots=%230F1110,%23231A15,%235C3825,%23B87333,%23D99B63
+            dist/github-contribution-grid-snake.svg?color_snake=%23D99B63&color_dots=%230D0D0D,%23231A15,%235C3825,%23B87333,%23E7B783
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E7B783&color_dots=%230D0D0D,%23231A15,%235C3825,%23B87333,%23D99B63
 
+      # Add rounded tiles and a copper frame
+      - name: Apply premium copper styling
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          for path in Path("dist").glob("*.svg"):
+              svg = path.read_text()
+
+              match = re.search(
+                  r'<svg\b[^>]*viewBox="([^"]+)"[^>]*>',
+                  svg
+              )
+
+              if not match:
+                  print(f"Skipping {path}: viewBox not found")
+                  continue
+
+              x, y, width, height = map(
+                  float, match.group(1).split()
+              )
+
+              # Rounded contribution tiles
+              svg = re.sub(
+                  r'<rect\b(?![^>]*\brx=)([^>]*)>',
+                  r'<rect rx="3" ry="3"\1>',
+                  svg
+              )
+
+              # Premium rounded obsidian background
+              background = f"""
+              <rect
+                x="{x}"
+                y="{y}"
+                width="{width}"
+                height="{height}"
+                rx="16"
+                ry="16"
+                fill="#0D0D0D"
+              />
+              """
+
+              # Copper border with subtle inset
+              inset = 3
+              border = f"""
+              <rect
+                x="{x + inset}"
+                y="{y + inset}"
+                width="{width - inset * 2}"
+                height="{height - inset * 2}"
+                rx="13"
+                ry="13"
+                fill="none"
+                stroke="#6F452B"
+                stroke-width="2"
+              />
+              """
+
+              # Insert background behind contribution tiles
+              svg = svg.replace(
+                  match.group(0),
+                  match.group(0) + background,
+                  1
+              )
+
+              # Add frame above the artwork
+              svg = svg.replace(
+                  "</svg>",
+                  border + "</svg>"
+              )
+
+              path.write_text(svg)
+              print(f"Styled: {path}")
+
+          PY
+
+      # Publish the generated SVG files
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
