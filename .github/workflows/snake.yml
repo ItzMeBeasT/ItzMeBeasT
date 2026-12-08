@@ -15,19 +15,20 @@ permissions:
 
 jobs:
   generate:
+    name: Generate Copper Contribution Snake
     runs-on: ubuntu-latest
 
     steps:
-      # Generate the contribution snake in copper colors
+      # Generate the contribution snake
       - name: Generate snake animation
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ItzMeBeasT
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23D99B63&color_dots=%23251B15,%233D281B,%236B3F25,%23B87333,%23E7B783
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E7B783&color_dots=%23251B15,%233D281B,%236B3F25,%23B87333,%23D99B63
+            dist/github-contribution-grid-snake.svg?color_snake=%23D99B63&color_dots=%233A3028,%235C4030,%238B5736,%23B87333,%23E7B783
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E7B783&color_dots=%233A3028,%235C4030,%238B5736,%23B87333,%23D99B63
 
-      # Add rounded copper outline without covering the grid
+      # Add a rounded copper frame without hiding the grid
       - name: Add rounded copper frame
         run: |
           python3 - <<'PY'
@@ -37,23 +38,23 @@ jobs:
           for path in Path("dist").glob("*.svg"):
               svg = path.read_text()
 
-              # Locate SVG dimensions
+              # Find the SVG viewBox
               match = re.search(
                   r'<svg\b[^>]*viewBox="([^"]+)"[^>]*>',
                   svg
               )
 
               if not match:
-                  print(f"Skipping: {path}")
+                  print(f"Skipping SVG without viewBox: {path}")
                   continue
 
               x, y, width, height = map(
-                  float, match.group(1).split()
+                  float,
+                  match.group(1).split()
               )
 
-              # Add a rounded frame only.
-              # No background overlay is inserted.
-              inset = 3
+              # Rounded copper outline
+              inset = 5
 
               border = f"""
               <rect
@@ -61,21 +62,24 @@ jobs:
                 y="{y + inset}"
                 width="{width - inset * 2}"
                 height="{height - inset * 2}"
-                rx="13"
-                ry="13"
+                rx="14"
+                ry="14"
                 fill="none"
                 stroke="#8B5736"
                 stroke-width="2"
               />
               """
 
+              # Add border only.
+              # Do not add a background rectangle over the grid.
               svg = svg.replace("</svg>", border + "</svg>")
 
               path.write_text(svg)
-              print(f"Frame added: {path}")
+              print(f"Styled successfully: {path}")
+
           PY
 
-      # Publish SVGs to the output branch
+      # Publish the generated SVG files
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
