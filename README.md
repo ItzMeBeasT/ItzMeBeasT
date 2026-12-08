@@ -1,7 +1,7 @@
 
 <!-- ================= GITHUB ACTIVITY ================= -->
 
-## `04` — GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -15,7 +15,7 @@
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ItzMeBeasT&hide_border=true&background=0D0D0D&ring=B87333&fire=D99B63&currStreakLabel=D99B63&sideLabels=F5F1EC&dates=8A8A8A&currStreakNum=F5F1EC&sideNums=F5F1EC&border_radius=12" alt="GitHub contribution streak"/>
+<img height="170" src="https://streak-stats.demolab.com?user=ItzMeBeasT&hide_border=true&background=0D0D0D&ring=B87333&fire=D99B63&currStreakLabel=D99B63&sideLabels=F5F1EC&dates=8A8A8A&currStreakNum=F5F1EC&sideNums=F5F1EC&border_radius=12" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
@@ -25,11 +25,15 @@
 
 ---
 
-## `05` — Contribution Trail
+## Contribution Trail
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/ItzMeBeasT/ItzMeBeasT/output/github-contribution-grid-snake-dark.svg" alt="Obsidian copper contribution snake"/>
+<img
+  width="100%"
+  src="https://raw.githubusercontent.com/ItzMeBeasT/ItzMeBeasT/output/github-contribution-grid-snake-dark.svg?v=4"
+  alt="Obsidian copper animated contribution snake"
+/>
 
 </div>
 
@@ -47,6 +51,10 @@
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:B87333,45:3A251A,75:171717,100:0D0D0D" alt="Obsidian copper footer"/>
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:B87333,45:3A251A,75:171717,100:0D0D0D"
+  alt="Obsidian copper footer"
+/>
 
 </div>
