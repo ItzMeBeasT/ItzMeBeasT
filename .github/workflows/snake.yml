@@ -1,5 +1,5 @@
 
-name: Generate Copper Snake Animation
+name: Generate Obsidian Copper Snake
 
 on:
   schedule:
@@ -7,18 +7,19 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - master
       - main
+      - master
 
 permissions:
   contents: write
 
 jobs:
   generate:
+    name: Generate and Style Snake
     runs-on: ubuntu-latest
 
     steps:
-      # Generate the contribution snake
+      # 1. Generate contribution snake SVGs
       - name: Generate snake animation
         uses: Platane/snk/svg-only@v3
         with:
@@ -27,8 +28,8 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=%23D99B63&color_dots=%230D0D0D,%23231A15,%235C3825,%23B87333,%23E7B783
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23E7B783&color_dots=%230D0D0D,%23231A15,%235C3825,%23B87333,%23D99B63
 
-      # Add rounded tiles and a copper frame
-      - name: Apply premium copper styling
+      # 2. Apply premium rounded copper styling
+      - name: Style SVG with Obsidian background and copper frame
         run: |
           python3 - <<'PY'
           import re
@@ -37,27 +38,31 @@ jobs:
           for path in Path("dist").glob("*.svg"):
               svg = path.read_text()
 
-              match = re.search(
-                  r'<svg\b[^>]*viewBox="([^"]+)"[^>]*>',
+              # Find the SVG root and its viewBox
+              root_match = re.search(r'<svg\b[^>]*>', svg)
+              viewbox_match = re.search(
+                  r'\bviewBox="([^"]+)"',
                   svg
               )
 
-              if not match:
-                  print(f"Skipping {path}: viewBox not found")
+              if not root_match or not viewbox_match:
+                  print(f"Skipping invalid SVG: {path}")
                   continue
 
               x, y, width, height = map(
-                  float, match.group(1).split()
+                  float,
+                  viewbox_match.group(1).split()
               )
 
-              # Rounded contribution tiles
+              # Round contribution tiles without changing their colors
               svg = re.sub(
                   r'<rect\b(?![^>]*\brx=)([^>]*)>',
                   r'<rect rx="3" ry="3"\1>',
                   svg
               )
 
-              # Premium rounded obsidian background
+              # Obsidian background — inserted FIRST,
+              # so contribution tiles render above it.
               background = f"""
               <rect
                 x="{x}"
@@ -70,8 +75,9 @@ jobs:
               />
               """
 
-              # Copper border with subtle inset
+              # Elegant copper outline — rendered above the grid
               inset = 3
+
               border = f"""
               <rect
                 x="{x + inset}"
@@ -81,30 +87,31 @@ jobs:
                 rx="13"
                 ry="13"
                 fill="none"
-                stroke="#6F452B"
+                stroke="#8B5736"
                 stroke-width="2"
               />
               """
 
-              # Insert background behind contribution tiles
-              svg = svg.replace(
-                  match.group(0),
-                  match.group(0) + background,
-                  1
+              # Insert background immediately after SVG root
+              root_match = re.search(r'<svg\b[^>]*>', svg)
+              svg = (
+                  svg[:root_match.end()]
+                  + background
+                  + svg[root_match.end():]
               )
 
-              # Add frame above the artwork
+              # Insert border before closing SVG
               svg = svg.replace(
                   "</svg>",
                   border + "</svg>"
               )
 
               path.write_text(svg)
-              print(f"Styled: {path}")
+              print(f"Successfully styled: {path}")
 
           PY
 
-      # Publish the generated SVG files
+      # 3. Publish generated SVGs to output branch
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
