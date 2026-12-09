@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,55:1A1511,100:B87333&height=230&section=header&text=REGAN&fontSize=64&fontColor=F5F5F5&fontAlignY=35&desc=FULL-STACK%20SOFTWARE%20ENGINEER&descSize=17&descAlignY=55&descColor=D99B63&animation=fadeIn" width="100%" alt="Regan — Full-Stack Software Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,55:1A1511,100:B87333&height=230&section=header&text=REGAN&fontSize=64&fontColor=F5F5F5&fontAlignY=35&desc=AI%20FULL-STACK%20%C2%B7%20AI%20ENGINEER%20%C2%B7%20FDE&descSize=17&descAlignY=55&descColor=D99B63&animation=fadeIn" width="100%" alt="Regan — AI Full-Stack Engineer"/>
 
 <br/>
 
-
-
-<b>AI · CLOUD · PRODUCT ENGINEERING</b>
+<b>AI FULL-STACK · AI ENGINEERING · FORWARD DEPLOYED</b>
 <br/><br/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=D99B63&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Building+software+end-to-end.;Full-Stack+Engineer+%7C+AI+%7C+Cloud;Frontend+%E2%86%92+API+%E2%86%92+Data+%E2%86%92+Deployment" alt="Engineering focus"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=D99B63&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Building+AI+products+end-to-end.;AI+Full-Stack+%7C+AI+Engineer+%7C+FDE;From+customer+problem+%E2%86%92+shipped+system" alt="Engineering focus"/>
 <br/><br/>
 <a href="https://www.linkedin.com/in/regan-jesuraju/">
 <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
@@ -42,15 +40,17 @@
 >
 > **I want to understand the system underneath — and use every tool that makes me better at building it.**
 
-I build software end-to-end — from the **interface and API to the data model, AI layer and cloud deployment**.
+I build AI-powered products end-to-end — from the **interface and API to the data layer, LLM/RAG pipeline and cloud deployment**.
 
-AI is a capability I integrate into products when it creates real value.
+I'm aiming at roles where engineering meets real problems:
 
-Cloud is the layer I use to take those systems beyond localhost.
+- **AI Full-Stack Engineer** — shipping complete AI products
+- **AI Engineer** — LLM integration, RAG, agents, evaluation
+- **Forward Deployed Engineer** — turning messy customer problems into working systems
 
-And underneath everything:
+Underneath everything:
 
-**Java · DSA · OOP · Backend Engineering · Databases · System Design**
+**DSA · OOP · DBMS · OS · Networks · System Design**
 
 <br/>
 
@@ -60,31 +60,36 @@ And underneath everything:
 
 ```javascript
 const regan = {
-  role: "Full-Stack Software Engineer",
+  role: "Aspiring AI Full-Stack Engineer",
   education: "Computer Engineering @ Karunya University",
 
-  focus: [
-    "Software Engineering",
-    "Full-Stack Development",
-    "AI-Powered Applications",
-    "Backend Engineering",
-    "Cloud Deployment"
+  targetRoles: [
+    "AI Full-Stack Engineer",
+    "AI Engineer",
+    "Forward Deployed Engineer"
   ],
 
   core: {
-    language: "Java",
-    problemSolving: "DSA",
+    languages: ["Java", "Python", "JavaScript", "TypeScript", "SQL"],
     frontend: "React",
     backend: "Node.js + Express",
     databases: ["MongoDB", "MySQL", "Firestore"],
-    ai: "Gemini",
-    cloud: ["AWS", "Google Cloud"]
+    ai: ["Gemini", "LLM integration", "Structured output"],
+    cloud: ["AWS", "Google Cloud", "Docker", "GitHub Actions"],
+    fundamentals: ["DSA", "OOP", "DBMS", "OS", "CN", "System Design"]
   },
+
+  learningNext: [
+    "RAG + vector databases",
+    "AI agents + MCP",
+    "FastAPI / Spring Boot",
+    "PostgreSQL + Redis"
+  ],
 
   philosophy: "Build → Understand → Test → Ship",
 
   currentMission:
-    "Become genuinely strong at software engineering"
+    "Ship AI products I can explain end to end"
 };
 ```
 
@@ -104,25 +109,50 @@ const regan = {
 
 ---
 
-</a>
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 resume-fit-ai
+AI resume-vs-job-description analyzer.
+<br/><sub>React · Express · MongoDB · Gemini</sub>
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ View repo</b></a>
 
 </td>
+<td width="50%" valign="top">
 
+### 🧠 Gemini LifeOS
+AI reflection-to-action journal app.
+<br/><sub>Gemini · Firestore</sub>
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ View repo</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☸️ Kubernetes Monitoring Dashboard
+Infrastructure monitoring platform for containerized workloads.
+<br/><sub>Docker · Kubernetes</sub>
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ View repo</b></a>
+
+</td>
 <td width="50%" valign="top">
 
 ### 🚧 What's Next
 
 I'm deliberately building a smaller number of **deeper projects** instead of filling my profile with tutorial clones.
-
-<a href="https://github.com/ItzMeBeasT?tab=repositories">
-<b>→ Explore all repositories</b>
-</a>
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ Explore all repositories</b></a>
 
 </td>
-
 </tr>
 </table>
-
 
 ---
 
@@ -136,42 +166,50 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 <img src="https://img.shields.io/badge/Python-0D0D0D?style=for-the-badge&logo=python&logoColor=D99B63" alt="Python"/>
 <img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=for-the-badge&logo=javascript&logoColor=D99B63" alt="JavaScript"/>
 <img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=for-the-badge&logo=typescript&logoColor=D99B63" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=D99B63" alt="SQL"/>
 <br/><br/>
 
 ### Frontend
 
 <img src="https://img.shields.io/badge/React-0D0D0D?style=for-the-badge&logo=react&logoColor=D99B63" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-0D0D0D?style=for-the-badge&logo=nextdotjs&logoColor=D99B63" alt="Next.js"/>
 <img src="https://img.shields.io/badge/Vite-0D0D0D?style=for-the-badge&logo=vite&logoColor=D99B63" alt="Vite"/>
 <img src="https://img.shields.io/badge/Tailwind-0D0D0D?style=for-the-badge&logo=tailwindcss&logoColor=D99B63" alt="Tailwind CSS"/>
 <br/><br/>
 
-### Backend & Data
+### Backend & APIs
 
 <img src="https://img.shields.io/badge/Node.js-0D0D0D?style=for-the-badge&logo=nodedotjs&logoColor=D99B63" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Express-0D0D0D?style=for-the-badge&logo=express&logoColor=D99B63" alt="Express"/>
+<img src="https://img.shields.io/badge/FastAPI-0D0D0D?style=for-the-badge&logo=fastapi&logoColor=D99B63" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-0D0D0D?style=for-the-badge&logo=springboot&logoColor=D99B63" alt="Spring Boot"/>
+<br/><br/>
+
+### Data
+
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=D99B63" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/MongoDB-0D0D0D?style=for-the-badge&logo=mongodb&logoColor=D99B63" alt="MongoDB"/>
 <img src="https://img.shields.io/badge/MySQL-0D0D0D?style=for-the-badge&logo=mysql&logoColor=D99B63" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Redis-0D0D0D?style=for-the-badge&logo=redis&logoColor=D99B63" alt="Redis"/>
 <img src="https://img.shields.io/badge/Firestore-0D0D0D?style=for-the-badge&logo=firebase&logoColor=D99B63" alt="Firestore"/>
 <br/><br/>
 
-### AI
-
-
-
+### AI & LLMs
 
 <img src="https://img.shields.io/badge/Gemini-0D0D0D?style=for-the-badge&logo=google&logoColor=D99B63" alt="Gemini"/>
-<img src="https://img.shields.io/badge/Structured%20Output-0D0D0D?style=for-the-badge&logoColor=D99B63" alt="Structured output"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-0D0D0D?style=for-the-badge&logoColor=D99B63" alt="LLM integration"/>
+<img src="https://img.shields.io/badge/RAG%20%2B%20Vector%20DBs-0D0D0D?style=for-the-badge&logoColor=D99B63" alt="RAG and vector databases"/>
+<img src="https://img.shields.io/badge/LangChain-0D0D0D?style=for-the-badge&logo=langchain&logoColor=D99B63" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-0D0D0D?style=for-the-badge&logo=huggingface&logoColor=D99B63" alt="Hugging Face"/>
 <br/><br/>
 
-
 ### Cloud & Delivery
-
-
 
 <img src="https://img.shields.io/badge/AWS-0D0D0D?style=for-the-badge&logo=amazonaws&logoColor=D99B63" alt="AWS"/>
 <img src="https://img.shields.io/badge/Google%20Cloud-0D0D0D?style=for-the-badge&logo=googlecloud&logoColor=D99B63" alt="Google Cloud"/>
 <img src="https://img.shields.io/badge/Docker-0D0D0D?style=for-the-badge&logo=docker&logoColor=D99B63" alt="Docker"/>
 <img src="https://img.shields.io/badge/GitHub%20Actions-0D0D0D?style=for-the-badge&logo=githubactions&logoColor=D99B63" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/Linux-0D0D0D?style=for-the-badge&logo=linux&logoColor=D99B63" alt="Linux"/>
 
 </div>
 
@@ -188,7 +226,7 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 │   dramatically faster.                                       │
 │                                                              │
 │   I use AI to accelerate implementation, exploration and     │
-│   iteration — while keeping architecture, validation,        │
+│   iteration — while keeping architecture, evals,             │
 │   debugging and engineering decisions mine.                  │
 │                                                              │
 │   The goal isn't to build more code.                         │
@@ -241,25 +279,6 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 
 ---
 
-<div align="center">
-
-### Always learning. Always building.
-
-<a href="https://github.com/ItzMeBeasT?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-My%20Repositories-171717?style=for-the-badge&logo=github&logoColor=D99B63&labelColor=0D0D0D" alt="Explore repositories"/>
-</a>
-
-<br/><br/>
-
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:B87333,45:3A251A,75:171717,100:0D0D0D"
-  alt="Obsidian copper footer"
-/>
-
-
----
-
 ## 🌐 Find Me
 
 <div align="center">
@@ -267,21 +286,12 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 <a href="https://github.com/ItzMeBeasT">
 <img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&logo=github&logoColor=F5F5F5" alt="GitHub"/>
 </a>
-
- 
-
 <a href="https://www.linkedin.com/in/regan-jesuraju/">
 <img src="https://img.shields.io/badge/LinkedIn-Regan%20Jesuraju-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
 </a>
-
- 
-
 <a href="http://regan-jesuraju-portfolio-2026.s3-website-ap-southeast-2.amazonaws.com/">
 <img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
 </a>
-
- 
-
 <a href="https://medium.com/@regannbis">
 <img src="https://img.shields.io/badge/Medium-Regan-0D0D0D?style=for-the-badge&logo=medium&logoColor=D99B63" alt="Medium"/>
 </a>
@@ -292,14 +302,10 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 
 <div align="center">
 
-## 🔥 Still here?
-
-**Then you've probably found something worth exploring.**
-
-<br/>
+### Always learning. Always building.
 
 <a href="https://github.com/ItzMeBeasT?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20THE%20CODE-B87333?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+  <img src="https://img.shields.io/badge/EXPLORE-My%20Repositories-171717?style=for-the-badge&logo=github&logoColor=D99B63&labelColor=0D0D0D" alt="Explore repositories"/>
 </a>
 
 <br/><br/>
@@ -311,7 +317,5 @@ Build systems. Solve problems. Keep learning. Keep shipping.
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B87333,100:0D0D0D&height=120&section=footer" width="100%" alt=""/>
-
-</div>
 
 </div>
