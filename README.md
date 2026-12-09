@@ -93,11 +93,123 @@ const regan = {
 };
 ```
 
+<div align="center">
+
+<a href="https://github.com/ItzMeBeasT">
+<img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&logo=github&logoColor=F5F5F5" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/regan-jesuraju/">
+<img src="https://img.shields.io/badge/LinkedIn-Regan%20Jesuraju-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
+</a>
+<a href="http://regan-jesuraju-portfolio-2026.s3-website-ap-southeast-2.amazonaws.com/">
+<img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
+</a>
+
+</div>
+
 ---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 resume-fit-ai
+AI resume-vs-job-description analyzer.
+<br/><sub>React · Express · MongoDB · Gemini</sub>
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ View repo</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Gemini LifeOS
+AI reflection-to-action journal app.
+<br/><sub>Gemini · Firestore</sub>
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ View repo</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☸️ Kubernetes Monitoring Dashboard
+Infrastructure monitoring platform for containerized workloads.
+<br/><sub>Docker · Kubernetes</sub>
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ View repo</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚧 What's Next
+
+I'm deliberately building a smaller number of **deeper projects** instead of filling my profile with tutorial clones.
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ Explore all repositories</b></a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ItzMeBeasT/ItzMeBeasT/main/assets/tech-stack.png" width="100%" alt="Tech Stack — Languages: Java, Python, JavaScript, TypeScript, SQL. Frontend: React, Next.js, Vite, Tailwind. Backend and APIs: Node.js, Express, FastAPI, Spring Boot. Data: PostgreSQL, MongoDB, MySQL, Redis, Firebase. AI and LLMs: Gemini, LLM integration, LangChain, Hugging Face, RAG, vector databases, AI agents. Cloud and delivery: AWS, Google Cloud, Docker, GitHub Actions, Linux."/>
+### Languages
+
+<img src="https://img.shields.io/badge/Java-0D0D0D?style=for-the-badge&logo=openjdk&logoColor=D99B63" alt="Java"/>
+<img src="https://img.shields.io/badge/Python-0D0D0D?style=for-the-badge&logo=python&logoColor=D99B63" alt="Python"/>
+<img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=for-the-badge&logo=javascript&logoColor=D99B63" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=for-the-badge&logo=typescript&logoColor=D99B63" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=D99B63" alt="SQL"/>
+<br/><br/>
+
+### Frontend
+
+<img src="https://img.shields.io/badge/React-0D0D0D?style=for-the-badge&logo=react&logoColor=D99B63" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-0D0D0D?style=for-the-badge&logo=nextdotjs&logoColor=D99B63" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Vite-0D0D0D?style=for-the-badge&logo=vite&logoColor=D99B63" alt="Vite"/>
+<img src="https://img.shields.io/badge/Tailwind-0D0D0D?style=for-the-badge&logo=tailwindcss&logoColor=D99B63" alt="Tailwind CSS"/>
+<br/><br/>
+
+### Backend & APIs
+
+<img src="https://img.shields.io/badge/Node.js-0D0D0D?style=for-the-badge&logo=nodedotjs&logoColor=D99B63" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-0D0D0D?style=for-the-badge&logo=express&logoColor=D99B63" alt="Express"/>
+<img src="https://img.shields.io/badge/FastAPI-0D0D0D?style=for-the-badge&logo=fastapi&logoColor=D99B63" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-0D0D0D?style=for-the-badge&logo=springboot&logoColor=D99B63" alt="Spring Boot"/>
+<br/><br/>
+
+### Data
+
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=D99B63" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MongoDB-0D0D0D?style=for-the-badge&logo=mongodb&logoColor=D99B63" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/MySQL-0D0D0D?style=for-the-badge&logo=mysql&logoColor=D99B63" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Redis-0D0D0D?style=for-the-badge&logo=redis&logoColor=D99B63" alt="Redis"/>
+<img src="https://img.shields.io/badge/Firestore-0D0D0D?style=for-the-badge&logo=firebase&logoColor=D99B63" alt="Firestore"/>
+<br/><br/>
+
+### AI & LLMs
+
+<img src="https://img.shields.io/badge/Gemini-0D0D0D?style=for-the-badge&logo=google&logoColor=D99B63" alt="Gemini"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-0D0D0D?style=for-the-badge&logoColor=D99B63" alt="LLM integration"/>
+<img src="https://img.shields.io/badge/RAG%20%2B%20Vector%20DBs-0D0D0D?style=for-the-badge&logoColor=D99B63" alt="RAG and vector databases"/>
+<img src="https://img.shields.io/badge/LangChain-0D0D0D?style=for-the-badge&logo=langchain&logoColor=D99B63" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-0D0D0D?style=for-the-badge&logo=huggingface&logoColor=D99B63" alt="Hugging Face"/>
+<br/><br/>
+
+### Cloud & Delivery
+
+<img src="https://img.shields.io/badge/AWS-0D0D0D?style=for-the-badge&logo=amazonaws&logoColor=D99B63" alt="AWS"/>
+<img src="https://img.shields.io/badge/Google%20Cloud-0D0D0D?style=for-the-badge&logo=googlecloud&logoColor=D99B63" alt="Google Cloud"/>
+<img src="https://img.shields.io/badge/Docker-0D0D0D?style=for-the-badge&logo=docker&logoColor=D99B63" alt="Docker"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-0D0D0D?style=for-the-badge&logo=githubactions&logoColor=D99B63" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/Linux-0D0D0D?style=for-the-badge&logo=linux&logoColor=D99B63" alt="Linux"/>
 
 </div>
 
@@ -145,7 +257,7 @@ const regan = {
 
 <br/><br/>
 
-<img width="100%" src="https://ghchart.rshah.org/B87333/ItzMeBeasT" alt="GitHub contribution calendar"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ItzMeBeasT&bg_color=0D0D0D&color=F5F1EC&line=B87333&point=E7B783&area=true&hide_border=true&custom_title=Contribution%20Signal" alt="GitHub activity graph"/>
 
 </div>
 
@@ -167,11 +279,9 @@ const regan = {
 
 ---
 
+## 🌐 Find Me
+
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/ItzMeBeasT/ItzMeBeasT/main/assets/find-me.png" width="100%" alt="Find Me — GitHub @ItzMeBeasT, LinkedIn Regan Jesuraju, Portfolio live website, Medium @regannbis, Email regannbis@gmail.com"/>
-
-<br/>
 
 <a href="https://github.com/ItzMeBeasT">
 <img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&logo=github&logoColor=F5F5F5" alt="GitHub"/>
@@ -184,9 +294,6 @@ const regan = {
 </a>
 <a href="https://medium.com/@regannbis">
 <img src="https://img.shields.io/badge/Medium-Regan-0D0D0D?style=for-the-badge&logo=medium&logoColor=D99B63" alt="Medium"/>
-</a>
-<a href="mailto:regannbis@gmail.com">
-<img src="https://img.shields.io/badge/Email-regannbis%40gmail.com-0D0D0D?style=for-the-badge&logo=gmail&logoColor=D99B63" alt="Email"/>
 </a>
 
 </div>
