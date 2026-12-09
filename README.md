@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,55:1A1511,100:B87333&height=230&section=header&text=REGAN&fontSize=64&fontColor=F5F5F5&fontAlignY=35&desc=AI%20FULL-STACK%20%C2%B7%20AI%20ENGINEER%20%C2%B7%20FDE&descSize=17&descAlignY=55&descColor=D99B63&animation=fadeIn" width="100%" alt="Regan — AI Full-Stack Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,55:1A1511,100:B87333&height=230&section=header&text=Regan%20Jesuraju&fontSize=56&fontColor=F5F5F5&fontAlignY=35&desc=AI%20FULL-STACK%20%C2%B7%20AI%20ENGINEER%20%C2%B7%20FDE&descSize=17&descAlignY=55&descColor=D99B63&animation=fadeIn" width="100%" alt="Regan Jesuraju — AI Full-Stack Engineer"/>
 
 <br/>
 
@@ -23,8 +23,7 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=ItzMeBeasT&style=for-the-badge&color=B87333&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/ItzMeBeasT?style=for-the-badge&color=B87333&labelColor=0D0D0D&label=FOLLOWERS" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/ItzMeBeasT?style=for-the-badge&color=D99B63&labelColor=0D0D0D&label=TOTAL+STARS&affiliations=OWNER" alt="GitHub stars"/>
+<img src="https://img.shields.io/github/followers/ItzMeBeasT?style=for-the-badge&color=B87333&labelColor=0D0D0D&label=FOLLOWERS&cacheSeconds=3600" alt="GitHub followers"/>
 
 </div>
 
@@ -60,6 +59,7 @@ Underneath everything:
 
 ```javascript
 const regan = {
+  name: "Regan Jesuraju",
   role: "Aspiring AI Full-Stack Engineer",
   education: "Computer Engineering @ Karunya University",
 
@@ -105,17 +105,15 @@ const regan = {
 <img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
 </a>
 
-
+</div>
 
 ### 🚧 What's Next
 
 I'm deliberately building a smaller number of **deeper projects** instead of filling my profile with tutorial clones.
-<br/><br/>
-<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ Explore all repositories</b></a>
 
-</td>
-</tr>
-</table>
+<div align="center">
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ Explore all repositories</b></a>
+</div>
 
 ---
 
@@ -207,19 +205,16 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 <div align="center">
 
 <a href="https://github.com/ItzMeBeasT">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=ItzMeBeasT&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=D99B63&icon_color=B87333&text_color=F5F1EC&border_radius=12" alt="GitHub profile statistics"/>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=ItzMeBeasT&show_icons=true&hide_border=true&include_all_commits=true&cache_seconds=21600&bg_color=0D0D0D&title_color=D99B63&icon_color=B87333&text_color=F5F1EC&border_radius=12" alt="GitHub profile statistics"/>
 </a>
 &nbsp;
 <a href="https://github.com/ItzMeBeasT">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ItzMeBeasT&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=D99B63&text_color=F5F1EC&border_radius=12" alt="Most used languages"/>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ItzMeBeasT&layout=compact&hide_border=true&cache_seconds=21600&bg_color=0D0D0D&title_color=D99B63&text_color=F5F1EC&border_radius=12" alt="Most used languages"/>
 </a>
 
 <br/><br/>
 
 <img height="170" src="https://streak-stats.demolab.com?user=ItzMeBeasT&hide_border=true&background=0D0D0D&ring=B87333&fire=D99B63&currStreakLabel=D99B63&sideLabels=F5F1EC&dates=8A8A8A&currStreakNum=F5F1EC&sideNums=F5F1EC&border_radius=12" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
 
 </div>
 
@@ -231,7 +226,7 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 
 <img
   width="100%"
-  src="https://raw.githubusercontent.com/ItzMeBeasT/ItzMeBeasT/output/github-contribution-grid-snake-dark.svg?v=4"
+  src="https://raw.githubusercontent.com/ItzMeBeasT/ItzMeBeasT/output/github-contribution-grid-snake-dark.svg?v=5"
   alt="Obsidian copper animated contribution snake"
 />
 
