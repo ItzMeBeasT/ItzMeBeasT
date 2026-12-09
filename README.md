@@ -220,7 +220,6 @@ I'm deliberately building a smaller number of **deeper projects** instead of fil
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ItzMeBeasT&bg_color=0D0D0D&color=F5F1EC&line=B87333&point=E7B783&area=true&hide_border=true&custom_title=Contribution%20Signal" alt="GitHub activity graph"/>
 
 </div>
 
