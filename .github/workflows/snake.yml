@@ -1,9 +1,8 @@
-
 name: Generate Obsidian Copper Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */12 * * *"   # twice a day (00:00 and 12:00 UTC)
   workflow_dispatch:
   push:
     branches:
@@ -13,17 +12,23 @@ on:
 permissions:
   contents: write
 
+# Avoid overlapping runs if you push several times quickly
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
 jobs:
   generate:
     name: Generate Copper Contribution Snake
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       # Generate the contribution snake
       - name: Generate snake animation
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ItzMeBeasT
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%23D99B63&color_dots=%233A3028,%235C4030,%238B5736,%23B87333,%23E7B783
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23E7B783&color_dots=%233A3028,%235C4030,%238B5736,%23B87333,%23D99B63
@@ -39,19 +44,13 @@ jobs:
               svg = path.read_text()
 
               # Find the SVG viewBox
-              match = re.search(
-                  r'<svg\b[^>]*viewBox="([^"]+)"[^>]*>',
-                  svg
-              )
+              match = re.search(r'<svg\b[^>]*viewBox="([^"]+)"[^>]*>', svg)
 
               if not match:
                   print(f"Skipping SVG without viewBox: {path}")
                   continue
 
-              x, y, width, height = map(
-                  float,
-                  match.group(1).split()
-              )
+              x, y, width, height = map(float, match.group(1).split())
 
               # Rounded copper outline
               inset = 5
@@ -70,16 +69,14 @@ jobs:
               />
               """
 
-              # Add border only.
-              # Do not add a background rectangle over the grid.
+              # Border only, no background rectangle over the grid
               svg = svg.replace("</svg>", border + "</svg>")
 
               path.write_text(svg)
               print(f"Styled successfully: {path}")
-
           PY
 
-      # Publish the generated SVG files
+      # Publish the generated SVG files to the output branch
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
