@@ -1,36 +1,30 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D0D0D,55:1A1511,100:B87333&amp;height=230&amp;section=header&amp;text=REGAN&amp;fontSize=64&amp;fontColor=F5F5F5&amp;fontAlignY=35&amp;desc=BACKEND%20%26%20SYSTEMS%20ENGINEERING%20%C2%B7%20CLOUD%20%C2%B7%20AI&amp;descSize=17&amp;descAlignY=55&amp;descColor=D99B63&amp;animation=fadeIn" width="100%" alt="Regan — Backend and Systems Engineering"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,55:1A1511,100:B87333&height=230&section=header&text=REGAN&fontSize=64&fontColor=F5F5F5&fontAlignY=35&desc=AI%20FULL-STACK%20%C2%B7%20AI%20ENGINEER%20%C2%B7%20FDE&descSize=17&descAlignY=55&descColor=D99B63&animation=fadeIn" width="100%" alt="Regan — AI Full-Stack Engineer"/>
 
 <br/>
 
-<b>BACKEND &amp; SYSTEMS ENGINEERING · CLOUD · SECURITY · AI</b>
-
+<b>AI FULL-STACK · AI ENGINEERING · FORWARD DEPLOYED</b>
 <br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;pause=1200&amp;color=D99B63&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;repeat=true&amp;width=760&amp;height=85&amp;lines=Building+reliable+software+from+the+fundamentals.;Backend+%26+Systems+Engineering;Code+%E2%86%92+Data+%E2%86%92+Infrastructure+%E2%86%92+Production" alt="Engineering focus"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=D99B63&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Building+AI+products+end-to-end.;AI+Full-Stack+%7C+AI+Engineer+%7C+FDE;From+customer+problem+%E2%86%92+shipped+system" alt="Engineering focus"/>
 <br/><br/>
-
 <a href="https://www.linkedin.com/in/regan-jesuraju/">
-<img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&amp;logo=linkedin&amp;logoColor=D99B63" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
 </a>
 <a href="http://regan-jesuraju-portfolio-2026.s3-website-ap-southeast-2.amazonaws.com/">
-<img src="https://img.shields.io/badge/Portfolio-0D0D0D?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=D99B63" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
 </a>
 <a href="https://medium.com/@regannbis">
-<img src="https://img.shields.io/badge/Medium-0D0D0D?style=for-the-badge&amp;logo=medium&amp;logoColor=D99B63" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-0D0D0D?style=for-the-badge&logo=medium&logoColor=D99B63" alt="Medium"/>
 </a>
 <a href="mailto:regannbis@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&amp;logo=gmail&amp;logoColor=D99B63" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=D99B63" alt="Email"/>
 </a>
-
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=ItzMeBeasT&amp;style=for-the-badge&amp;color=B87333&amp;label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/ItzMeBeasT?style=for-the-badge&amp;color=B87333&amp;labelColor=0D0D0D&amp;label=FOLLOWERS" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/ItzMeBeasT?style=for-the-badge&amp;color=D99B63&amp;labelColor=0D0D0D&amp;label=TOTAL+STARS&amp;affiliations=OWNER" alt="GitHub stars"/>
+<img src="https://komarev.com/ghpvc/?username=ItzMeBeasT&style=for-the-badge&color=B87333&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/ItzMeBeasT?style=for-the-badge&color=B87333&labelColor=0D0D0D&label=FOLLOWERS" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/ItzMeBeasT?style=for-the-badge&color=D99B63&labelColor=0D0D0D&label=TOTAL+STARS&affiliations=OWNER" alt="GitHub stars"/>
 
 </div>
 
@@ -46,11 +40,17 @@
 >
 > **I want to understand the system underneath — and use every tool that makes me better at building it.**
 
-I’m building toward becoming a **Software Engineer focused on Backend & Systems Engineering**. I want to understand how applications are designed, how APIs and databases work, how systems behave under load, and how software is tested, secured, and deployed.
+I build AI-powered products end-to-end — from the **interface and API to the data layer, LLM/RAG pipeline and cloud deployment**.
 
-My supporting areas of interest are **Cloud, Security, and AI Engineering**. I’m prioritizing strong software engineering fundamentals before expanding into advanced specializations.
+I'm aiming at roles where engineering meets real problems:
 
-**DSA · OOP · DBMS · OS · Networks · Software Design · System Design**
+- **AI Full-Stack Engineer** — shipping complete AI products
+- **AI Engineer** — LLM integration, RAG, agents, evaluation
+- **Forward Deployed Engineer** — turning messy customer problems into working systems
+
+Underneath everything:
+
+**DSA · OOP · DBMS · OS · Networks · System Design**
 
 <br/>
 
@@ -60,42 +60,60 @@ My supporting areas of interest are **Cloud, Security, and AI Engineering**. I�
 
 ```javascript
 const regan = {
-  role: "Aspiring Software Engineer",
-  focus: "Backend & Systems Engineering",
+  role: "Aspiring AI Full-Stack Engineer",
   education: "Computer Engineering @ Karunya University",
 
-  foundations: [
-    "Data Structures & Algorithms",
-    "Object-Oriented Programming",
-    "Operating Systems",
-    "Computer Networks",
-    "Databases",
-    "Software Design"
+  targetRoles: [
+    "AI Full-Stack Engineer",
+    "AI Engineer",
+    "Forward Deployed Engineer"
   ],
 
-  supportingAreas: [
-    "Cloud Computing",
-    "Application Security",
-    "AI Engineering"
+  core: {
+    languages: ["Java", "Python", "JavaScript", "TypeScript", "SQL"],
+    frontend: "React",
+    backend: "Node.js + Express",
+    databases: ["MongoDB", "MySQL", "Firestore"],
+    ai: ["Gemini", "LLM integration", "Structured output"],
+    cloud: ["AWS", "Google Cloud", "Docker", "GitHub Actions"],
+    fundamentals: ["DSA", "OOP", "DBMS", "OS", "CN", "System Design"]
+  },
+
+  learningNext: [
+    "RAG + vector databases",
+    "AI agents + MCP",
+    "FastAPI / Spring Boot",
+    "PostgreSQL + Redis"
   ],
 
-  approach: "Learn → Build → Test → Improve"
+  philosophy: "Build → Understand → Test → Ship",
+
+  currentMission:
+    "Ship AI products I can explain end to end"
 };
 ```
 
 <div align="center">
 
 <a href="https://github.com/ItzMeBeasT">
-<img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=F5F5F5" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&logo=github&logoColor=F5F5F5" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/regan-jesuraju/">
-<img src="https://img.shields.io/badge/LinkedIn-Regan%20Jesuraju-0D0D0D?style=for-the-badge&amp;logo=linkedin&amp;logoColor=D99B63" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Regan%20Jesuraju-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
 </a>
 <a href="http://regan-jesuraju-portfolio-2026.s3-website-ap-southeast-2.amazonaws.com/">
-<img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=D99B63" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
 </a>
 
-</div>
+### 🚧 What's Next
+
+I'm deliberately building a smaller number of **deeper projects** instead of filling my profile with tutorial clones.
+<br/><br/>
+<a href="https://github.com/ItzMeBeasT?tab=repositories"><b>→ Explore all repositories</b></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -103,64 +121,56 @@ const regan = {
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
+### Languages
 
-### 💻 Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,postgres&amp;theme=dark" alt="Java, Python, JavaScript, TypeScript and SQL"/>
-
-</td>
-<td align="center" width="50%">
-
-### 🎨 Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&amp;theme=dark" alt="React, Next.js, Vite and Tailwind CSS"/>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### ⚙️ Backend & APIs
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring&amp;theme=dark" alt="Node.js, Express, FastAPI and Spring Boot"/>
-
-</td>
-<td align="center" width="50%">
-
-### 🗄️ Data & Storage
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,firebase&amp;theme=dark" alt="PostgreSQL, MongoDB, MySQL, Redis and Firebase"/>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 🤖 AI Engineering
-
-<img src="https://skillicons.dev/icons?i=googleai,python&amp;theme=dark" alt="Google AI and Python"/>
-
+<img src="https://img.shields.io/badge/Java-0D0D0D?style=for-the-badge&logo=openjdk&logoColor=D99B63" alt="Java"/>
+<img src="https://img.shields.io/badge/Python-0D0D0D?style=for-the-badge&logo=python&logoColor=D99B63" alt="Python"/>
+<img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=for-the-badge&logo=javascript&logoColor=D99B63" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=for-the-badge&logo=typescript&logoColor=D99B63" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=D99B63" alt="SQL"/>
 <br/><br/>
 
-<sub>LLM Integration · RAG · Vector Databases · AI Agents · LangChain · Hugging Face</sub>
+### Frontend
 
-</td>
-<td align="center" width="50%">
-
-### ☁️ Cloud & Systems
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,linux&amp;theme=dark" alt="AWS, Google Cloud, Docker, GitHub Actions and Linux"/>
-
+<img src="https://img.shields.io/badge/React-0D0D0D?style=for-the-badge&logo=react&logoColor=D99B63" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-0D0D0D?style=for-the-badge&logo=nextdotjs&logoColor=D99B63" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Vite-0D0D0D?style=for-the-badge&logo=vite&logoColor=D99B63" alt="Vite"/>
+<img src="https://img.shields.io/badge/Tailwind-0D0D0D?style=for-the-badge&logo=tailwindcss&logoColor=D99B63" alt="Tailwind CSS"/>
 <br/><br/>
 
-<sub>Cloud Deployment · CI/CD · System Fundamentals</sub>
+### Backend & APIs
 
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Node.js-0D0D0D?style=for-the-badge&logo=nodedotjs&logoColor=D99B63" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-0D0D0D?style=for-the-badge&logo=express&logoColor=D99B63" alt="Express"/>
+<img src="https://img.shields.io/badge/FastAPI-0D0D0D?style=for-the-badge&logo=fastapi&logoColor=D99B63" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-0D0D0D?style=for-the-badge&logo=springboot&logoColor=D99B63" alt="Spring Boot"/>
+<br/><br/>
+
+### Data
+
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=D99B63" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MongoDB-0D0D0D?style=for-the-badge&logo=mongodb&logoColor=D99B63" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/MySQL-0D0D0D?style=for-the-badge&logo=mysql&logoColor=D99B63" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Redis-0D0D0D?style=for-the-badge&logo=redis&logoColor=D99B63" alt="Redis"/>
+<img src="https://img.shields.io/badge/Firestore-0D0D0D?style=for-the-badge&logo=firebase&logoColor=D99B63" alt="Firestore"/>
+<br/><br/>
+
+### AI & LLMs
+
+<img src="https://img.shields.io/badge/Gemini-0D0D0D?style=for-the-badge&logo=google&logoColor=D99B63" alt="Gemini"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-0D0D0D?style=for-the-badge&logoColor=D99B63" alt="LLM integration"/>
+<img src="https://img.shields.io/badge/RAG%20%2B%20Vector%20DBs-0D0D0D?style=for-the-badge&logoColor=D99B63" alt="RAG and vector databases"/>
+<img src="https://img.shields.io/badge/LangChain-0D0D0D?style=for-the-badge&logo=langchain&logoColor=D99B63" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-0D0D0D?style=for-the-badge&logo=huggingface&logoColor=D99B63" alt="Hugging Face"/>
+<br/><br/>
+
+### Cloud & Delivery
+
+<img src="https://img.shields.io/badge/AWS-0D0D0D?style=for-the-badge&logo=amazonaws&logoColor=D99B63" alt="AWS"/>
+<img src="https://img.shields.io/badge/Google%20Cloud-0D0D0D?style=for-the-badge&logo=googlecloud&logoColor=D99B63" alt="Google Cloud"/>
+<img src="https://img.shields.io/badge/Docker-0D0D0D?style=for-the-badge&logo=docker&logoColor=D99B63" alt="Docker"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-0D0D0D?style=for-the-badge&logo=githubactions&logoColor=D99B63" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/Linux-0D0D0D?style=for-the-badge&logo=linux&logoColor=D99B63" alt="Linux"/>
 
 </div>
 
@@ -195,20 +205,20 @@ const regan = {
 <div align="center">
 
 <a href="https://github.com/ItzMeBeasT">
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=ItzMeBeasT&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D0D0D&amp;title_color=D99B63&amp;icon_color=B87333&amp;text_color=F5F1EC&amp;border_radius=12" alt="GitHub profile statistics"/>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=ItzMeBeasT&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=D99B63&icon_color=B87333&text_color=F5F1EC&border_radius=12" alt="GitHub profile statistics"/>
 </a>
 &nbsp;
 <a href="https://github.com/ItzMeBeasT">
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ItzMeBeasT&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D0D0D&amp;title_color=D99B63&amp;text_color=F5F1EC&amp;border_radius=12" alt="Most used languages"/>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ItzMeBeasT&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=D99B63&text_color=F5F1EC&border_radius=12" alt="Most used languages"/>
 </a>
 
 <br/><br/>
 
-<img height="170" src="https://streak-stats.demolab.com?user=ItzMeBeasT&amp;hide_border=true&amp;background=0D0D0D&amp;ring=B87333&amp;fire=D99B63&amp;currStreakLabel=D99B63&amp;sideLabels=F5F1EC&amp;dates=8A8A8A&amp;currStreakNum=F5F1EC&amp;sideNums=F5F1EC&amp;border_radius=12" alt="GitHub contribution streak"/>
+<img height="170" src="https://streak-stats.demolab.com?user=ItzMeBeasT&hide_border=true&background=0D0D0D&ring=B87333&fire=D99B63&currStreakLabel=D99B63&sideLabels=F5F1EC&dates=8A8A8A&currStreakNum=F5F1EC&sideNums=F5F1EC&border_radius=12" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ItzMeBeasT&amp;bg_color=0D0D0D&amp;color=F5F1EC&amp;line=B87333&amp;point=E7B783&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Signal" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ItzMeBeasT&bg_color=0D0D0D&color=F5F1EC&line=B87333&point=E7B783&area=true&hide_border=true&custom_title=Contribution%20Signal" alt="GitHub activity graph"/>
 
 </div>
 
@@ -234,59 +244,18 @@ const regan = {
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-### 👨‍💻 GitHub
-
 <a href="https://github.com/ItzMeBeasT">
-<img src="https://img.shields.io/badge/Explore_Repositories-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=D99B63" alt="Explore GitHub repositories"/>
+<img src="https://img.shields.io/badge/GitHub-ItzMeBeasT-0D0D0D?style=for-the-badge&logo=github&logoColor=F5F5F5" alt="GitHub"/>
 </a>
-
-</td>
-<td align="center" width="50%">
-
-### 💼 LinkedIn
-
 <a href="https://www.linkedin.com/in/regan-jesuraju/">
-<img src="https://img.shields.io/badge/Connect_with_me-0D0D0D?style=for-the-badge&amp;logo=linkedin&amp;logoColor=D99B63" alt="Connect on LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Regan%20Jesuraju-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=D99B63" alt="LinkedIn"/>
 </a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 🌍 Portfolio
-
 <a href="http://regan-jesuraju-portfolio-2026.s3-website-ap-southeast-2.amazonaws.com/">
-<img src="https://img.shields.io/badge/View_Portfolio-0D0D0D?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=D99B63" alt="Visit portfolio"/>
+<img src="https://img.shields.io/badge/Portfolio-Live-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=D99B63" alt="Portfolio"/>
 </a>
-
-</td>
-<td align="center" width="50%">
-
-### ✍️ Medium
-
 <a href="https://medium.com/@regannbis">
-<img src="https://img.shields.io/badge/Read_my_writing-0D0D0D?style=for-the-badge&amp;logo=medium&amp;logoColor=D99B63" alt="Read Medium articles"/>
+<img src="https://img.shields.io/badge/Medium-Regan-0D0D0D?style=for-the-badge&logo=medium&logoColor=D99B63" alt="Medium"/>
 </a>
-
-</td>
-</tr>
-<tr>
-<td align="center" colspan="2">
-
-### ✉️ Email
-
-<a href="mailto:regannbis@gmail.com">
-<img src="https://img.shields.io/badge/Contact_me-0D0D0D?style=for-the-badge&amp;logo=gmail&amp;logoColor=D99B63" alt="Send email"/>
-</a>
-
-</td>
-</tr>
-</table>
 
 </div>
 
@@ -297,7 +266,7 @@ const regan = {
 ### Always learning. Always building.
 
 <a href="https://github.com/ItzMeBeasT?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-My%20Repositories-171717?style=for-the-badge&amp;logo=github&amp;logoColor=D99B63&amp;labelColor=0D0D0D" alt="Explore repositories"/>
+  <img src="https://img.shields.io/badge/EXPLORE-My%20Repositories-171717?style=for-the-badge&logo=github&logoColor=D99B63&labelColor=0D0D0D" alt="Explore repositories"/>
 </a>
 
 <br/><br/>
@@ -308,6 +277,6 @@ Build systems. Solve problems. Keep learning. Keep shipping.
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:B87333,100:0D0D0D&amp;height=120&amp;section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B87333,100:0D0D0D&height=120&section=footer" width="100%" alt=""/>
 
 </div>
