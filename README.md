@@ -272,7 +272,6 @@ Build systems. Solve problems. Keep learning. Keep shipping.
 </sub>
 
 <br/><br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B87333,100:0D0D0D&height=120&section=footer" width="100%" alt=""/>
 
 </div>
